@@ -1,0 +1,32 @@
+# Build output
+publish-lite/
+build/
+out/
+bin/
+obj/
+*.o
+*.obj
+*.res
+*.exe
+
+# Local activity data (may contain window titles and browser URLs)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# The extracted SQLite source under vendor/ is sufficient for building
+sqlite-amalgamation.zip
+app-icon-v2.png
+vendor/sqlite-amalgamation-3530400/shell.c
+vendor/sqlite-amalgamation-3530400/sqlite3ext.h
